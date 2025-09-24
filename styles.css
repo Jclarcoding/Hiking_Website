@@ -1,0 +1,54 @@
+:root{
+    --font: "playfair display", "montserrat", sans-serif;
+    --background: #FDFBF7;
+}
+
+*{
+    font-size: 16px;
+}
+
+html{
+    background-color: var(--background);
+    max-width: 460px;
+    margin: 0 auto;
+}
+
+body{
+    margin: 0 auto;
+    display: grid;
+    height: 100vh;
+    grid-template-rows: 0.5fr 1fr 5fr 0.5fr;
+    grid-area: 
+            "nav nav nav"
+            "head head head"
+            "main main main"
+            "foot foot foot";
+
+    /* border: 5px solid green;
+    background: linear-gradient(to bottom right, red, green); */
+}
+
+.navigation{
+    width: 100%;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a{
+    padding: 30px;
+    font-size: 1.2em;
+    align-content: space-between;
+    
+}
+
+h1{
+    font-size: 3em;
+    text-align: center;
+    font-family: var(--font);
+    font-weight: bold;
+}
